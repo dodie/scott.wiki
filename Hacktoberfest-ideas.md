@@ -12,6 +12,8 @@
   - Depends on the Support for Java 13
   - Update the JUnit 5 based projects with tests for the [Text Blocks](https://openjdk.java.net/jeps/355) feature
 
+- Rebrand #55 for Kotlin, maybe create a few more with Scala, Clojure...
+
 
 - Support Switch Expressions preview feature
   - Depends on the Support for Java 13
