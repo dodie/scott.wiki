@@ -21,6 +21,6 @@
   - Might be interesting: https://github.com/GoogleContainerTools/jib
 
 
-- Rebrand #55 for Kotlin, maybe create a few more with Scala, Clojure...
+- Rebrand #55 for Kotlin, maybe create a few more with Scala, Clojure, Groovy...
 
 - #21
