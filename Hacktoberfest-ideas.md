@@ -27,3 +27,4 @@
 - Rebrand #55 for Kotlin, maybe create a few more with Scala, Clojure, Groovy...
 - #21
 - #43
+- #78
