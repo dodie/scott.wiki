@@ -7,7 +7,6 @@
 - #78
 
 # Wrap up before October:
-- #66
 - #60 
 - #32
 
