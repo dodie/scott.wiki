@@ -13,8 +13,4 @@
 - #60 
 - #32
 
-# Create follow-up issues:
-- add sonar badge
-- fix test coverage report (there are no conventional unit tests, just integration tests and currently no coverage is tracked for them)
-
 
