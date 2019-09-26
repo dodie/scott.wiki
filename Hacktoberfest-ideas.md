@@ -5,9 +5,4 @@
 - #21
 - #43
 - #78
-
-# More Ideas:
-- Rebrand #55 for Kotlin, maybe create a few more with Scala, Clojure, Groovy...
-
-
-
+- #55
