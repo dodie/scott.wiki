@@ -1,1 +1,0 @@
-- Add example for a popular testing tool to showcase it is supported. (https://dzone.com/articles/best-java-unit-testing-frameworks)
