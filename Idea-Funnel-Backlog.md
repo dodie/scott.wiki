@@ -1,0 +1,1 @@
+- Support other JVM languages: Kotlin, Scala, Clojure and Groovy [#55](https://github.com/dodie/scott/issues/55)
