@@ -1,1 +1,2 @@
 - Support other JVM languages: Kotlin, Scala, Clojure and Groovy [#55](https://github.com/dodie/scott/issues/55)
+- Render diagrammed assertions for failures (like Groovy's Power Assertions) [#26](https://github.com/dodie/scott/issues/26)
